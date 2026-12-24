@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+   <name>Training Hub</name>
+   <key>traininghub</key>
+   <state>stable</state>
+   <logo>https://raw.githubusercontent.com/diego39l/traininghub/main/logo.png</logo>
+   <description>
+      <short>
+         <en>A training hub inside GLPI: articles, videos, manuals and downloads.</en>
+         <pt_BR>Central de treinamentos no GLPI: passo a passo, vídeos, manuais e downloads.</pt_BR>
+      </short>
+      <long>
+         <en>Adds a Training section to the GLPI menu.
+
+- Catalogue with categories and search
+- Rich text articles written in GLPI
+- Videos, images and HTML pages shown on the page, other files as downloads
+- Drafts visible only to editors
+- Separate read and edit rights per profile
+
+The interface is in Brazilian Portuguese. Uninstalling removes all trainings and uploaded files.</en>
+         <pt_BR>Adiciona a seção Treinamento ao menu do GLPI.
+
+- Catálogo com categorias e busca
+- Passo a passo com texto formatado, escrito no GLPI
+- Vídeos, imagens e páginas HTML abertos na tela, demais arquivos para download
+- Rascunhos visíveis só para quem edita
+- Direitos de leitura e edição separados por perfil
+
+Desinstalar apaga todos os treinamentos e arquivos enviados.</pt_BR>
+      </long>
+   </description>
+   <homepage>https://github.com/diego39l/traininghub</homepage>
+   <download>https://github.com/diego39l/traininghub/releases</download>
+   <issues>https://github.com/diego39l/traininghub/issues</issues>
+   <readme>https://raw.githubusercontent.com/diego39l/traininghub/main/README.md</readme>
+   <changelog>https://raw.githubusercontent.com/diego39l/traininghub/main/CHANGELOG.md</changelog>
+   <authors>
+      <author>Diego Barros</author>
+   </authors>
+   <versions>
+      <version>
+         <num>1.1.0</num>
+         <compatibility>~12.0.0</compatibility>
+         <download_url>https://github.com/diego39l/traininghub/releases/download/1.1.0/traininghub-1.1.0.tar.gz</download_url>
+      </version>
+   </versions>
+   <langs>
+      <lang>pt_BR</lang>
+   </langs>
+   <license>GPL v3+</license>
+   <tags>
+      <en><tag>training</tag><tag>documentation</tag><tag>knowledge</tag></en>
+      <pt_BR><tag>treinamento</tag><tag>documentação</tag><tag>conhecimento</tag></pt_BR>
+   </tags>
+</root>
